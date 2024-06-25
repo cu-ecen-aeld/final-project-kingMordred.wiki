@@ -10,7 +10,6 @@ Will use Buildroot
 
 ***
 # Hardware Platform
-TBD: Mention hardware platform you plan to use. Include additional detail about how you plan to support with your build platform, including links to relevant documentation, if not in the list of currently [Supported Hardware](https://github.com/cu-ecen-aeld/aesd-assignments/wiki/Supported-Hardware-Platforms).
 Raspberry Pi 4
 
 ***
@@ -34,11 +33,9 @@ N/A
 # Source Code Organization
 TBD: Modify the content below:
 
-Buildroot or Yocto Repository will be hosted at [TBD]
+Buildroot Repository will be hosted at : https://github.com/cu-ecen-aeld/final-project-kingMordred
 
-ApplicationX code will be hosted in in a repository at [TBD]
-
-We request X additional repositories for application Y and Z.
+Graphical user interface will be hosted at : https://github.com/kingMordred/LVGLInterface
 
 ***
 # Team project members:
