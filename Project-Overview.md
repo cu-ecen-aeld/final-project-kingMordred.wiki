@@ -1,6 +1,7 @@
 # Overview
- Include at least one block diagram showing all hardware components and interactions.
 This project aims to generate a Raspberry Pi image using Busybox that servers a graphical user interface on a small touch screen plugged to the Pi through an HDMI cord, intended for home appliance applications such as a fridge, a printer, etc... although will probably focus on the fridge example.
+The following diagram depicts a very simple presentation of the project.
+![Diagram](https://drive.google.com/file/d/15hKE8DYbot5KcKnS3scHxVNA1OFQ7dA9/view?usp=sharing)
 
 ***
 
