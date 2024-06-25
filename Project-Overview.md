@@ -43,4 +43,4 @@ kingMordred - Owner
 
 ***
 # Schedule Page
-TBD: Include link to shared schedule wiki page below.
+https://github.com/users/kingMordred/projects/4/views/1
